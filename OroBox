@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oro Box | Postres en Copas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #fff;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #b08d57, #e6c87c);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #b08d57;
+            font-size: 2em;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: #fafafa;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Oro Box</h1>
+    <p>Postres en copas con cajas personalizadas para todo tipo de ocasiones</p>
+    <a href="#contacto" class="btn">Haz tu pedido</a>
+</header>
+
+<section>
+    <h2 class="section-title">Sobre Nosotros</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        En <strong>Oro Box</strong> creamos experiencias dulces y elegantes a través de postres en copas,
+        presentados en cajas personalizadas ideales para cumpleaños, aniversarios, eventos corporativos
+        y momentos especiales.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Postres Gourmet</h3>
+            <p>Elaborados con ingredientes de alta calidad y presentación premium.</p>
+        </div>
+        <div class="card">
+            <h3>Cajas Personalizadas</h3>
+            <p>Diseñadas según la ocasión: cumpleaños, bodas, fechas especiales.</p>
+        </div>
+        <div class="card">
+            <h3>Pedidos Especiales</h3>
+            <p>Adaptamos sabores, cantidades y diseños según tu necesidad.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">¿Por qué elegir Oro Box?</h2>
+    <div class="grid">
+        <div class="card">✨ Presentación elegante</div>
+        <div class="card">🍰 Sabor y calidad garantizados</div>
+        <div class="card">🎁 Ideal para regalar</div>
+        <div class="card">📦 Entrega puntual</div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2 class="section-title">Contacto</h2>
+    <p style="text-align:center;">
+        📲 Escríbenos y arma tu Oro Box ideal  
+        <br><br>
+        <strong>WhatsApp:</strong> +593 000 000 000  
+        <br>
+        <strong>Email:</strong> contacto@orobox.com
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Oro Box | Emprendimiento ecuatoriano</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/593000000000" target="_blank">
+    WhatsApp
+</a>
+
+</body>
+</html>
